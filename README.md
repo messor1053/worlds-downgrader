@@ -6,6 +6,12 @@ AE refuses to open a project saved by a newer release ("… was created with Aft
 
 Supports **`.aep`** projects, **`.aepx`** (XML) projects, and **`.ffx`** animation presets.
 
+![Worlds Downgrader — drop projects and presets anywhere](docs/screenshot-empty.png)
+
+Drag a batch in, pick a target on the version ladder, and convert — each file keeps its own From → To:
+
+![Worlds Downgrader — batch conversion with per-file status](docs/screenshot-run.png)
+
 ## Features
 
 - Drag **multiple files or whole folders** onto the window — it finds every `.aep`, `.aepx`, and `.ffx` inside.
